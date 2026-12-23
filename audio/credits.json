@@ -1,0 +1,855 @@
+{
+ "note": "All recordings were trimmed, filtered, levelled and re-encoded for this game. Files marked CC BY need the credit below shown to players.",
+ "recordings": [
+  {
+   "title": "Drawer_Basket_Open_Close.wav",
+   "author": "LamaMakesMusic",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/LamaMakesMusic/sounds/403543/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "basket",
+    "kulkulH",
+    "kulkulL",
+    "clatter",
+    "creak",
+    "shutter"
+   ]
+  },
+  {
+   "title": "red_vented_bulbul.wav",
+   "author": "soundbytez",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/soundbytez/sounds/114435/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "bulbul"
+   ]
+  },
+  {
+   "title": "collared_finchbill01.wav",
+   "author": "soundbytez",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/soundbytez/sounds/111014/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "bulbul"
+   ]
+  },
+  {
+   "title": "LL-Q12107 (bre)-Adriendelucca-chak.wav",
+   "author": "Adriendelucca",
+   "licence": "CC0 1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALL-Q12107_(bre)-Adriendelucca-chak.wav",
+   "usedFor": [
+    "cakL",
+    "cakM",
+    "cakH",
+    "cakAll"
+   ]
+  },
+  {
+   "title": "LL-Q150 (fra)-Ben (Mathsou)-chaque.wav",
+   "author": "Ben, recorded by Mathsou",
+   "licence": "CC0 1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALL-Q150_(fra)-Ben_(Mathsou)-chaque.wav",
+   "usedFor": [
+    "cakL",
+    "cakM",
+    "cakH",
+    "cakAll"
+   ]
+  },
+  {
+   "title": "LL-Q150 (fra)-Yug-chaque.wav",
+   "author": "Yug",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALL-Q150_(fra)-Yug-chaque.wav",
+   "usedFor": [
+    "cakL",
+    "cakM",
+    "cakH",
+    "cakAll"
+   ]
+  },
+  {
+   "title": "LL-Q1860 (eng)-Grendelkhan-chuck.wav",
+   "author": "Grendelkhan",
+   "licence": "CC0 1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALL-Q1860_(eng)-Grendelkhan-chuck.wav",
+   "usedFor": [
+    "cakL",
+    "cakM",
+    "cakH",
+    "cakAll"
+   ]
+  },
+  {
+   "title": "LL-Q1860 (eng)-Wodencafe-chuck.wav",
+   "author": "Wodencafe",
+   "licence": "CC0 1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://commons.wikimedia.org/wiki/File%3ALL-Q1860_(eng)-Wodencafe-chuck.wav",
+   "usedFor": [
+    "cakL",
+    "cakM",
+    "cakH",
+    "cakAll"
+   ]
+  },
+  {
+   "title": "Tribal Battle Chants/Shouts ",
+   "author": "qubodup",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/qubodup/sounds/160743/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "cakL",
+    "cakM",
+    "cakH",
+    "cakAll"
+   ]
+  },
+  {
+   "title": "Patata2__ses1.wav",
+   "author": "freesound",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/freesound/sounds/25314/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "cakL",
+    "cakM",
+    "cakH",
+    "cakAll",
+    "cheer"
+   ]
+  },
+  {
+   "title": "Cicada 20200619.wav (cicada, Western Ghats, Karnataka)",
+   "author": "Shyamal",
+   "licence": "CC0 1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://commons.wikimedia.org/wiki/File:Cicada_20200619.wav",
+   "usedFor": [
+    "cicada"
+   ]
+  },
+  {
+   "title": "Cicadas.wav",
+   "author": "PookyG",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/PookyG/sounds/166899/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "cicadas"
+   ]
+  },
+  {
+   "title": "Vårjacka.wav",
+   "author": "Ryding",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/Ryding/sounds/97171/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "cloth",
+    "flap",
+    "strap"
+   ]
+  },
+  {
+   "title": "Skinnjacka.wav",
+   "author": "Ryding",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/Ryding/sounds/97167/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "cloth",
+    "creak",
+    "strap"
+   ]
+  },
+  {
+   "title": "PrimaVoice: A Cross-Species Stimulus Set to Study Voice Processing in Primates (macaque clips)",
+   "author": "Clémentine Bodin, Régis Trapeau, Pascal Belin",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "url": "https://zenodo.org/records/15297317",
+   "usedFor": [
+    "coo",
+    "grunt",
+    "bark",
+    "scream"
+   ]
+  },
+  {
+   "title": "Data from: Distributed acoustic cues for caller identity in macaque vocalization",
+   "author": "Makoto Fukushima, Alexandra M. Doyle, Matthew P. Mullarkey, Mortimer Mishkin, Bruno B. Averbeck",
+   "licence": "CC0 1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://zenodo.org/records/4945428",
+   "usedFor": [
+    "coo"
+   ]
+  },
+  {
+   "title": "161229-Farm-Insects-Sounds-Bali.mp3",
+   "author": "Oxlaey",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/Oxlaey/sounds/371880/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "crickets"
+   ]
+  },
+  {
+   "title": "Apple_Crunch_04.wav",
+   "author": "Koops",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/Koops/sounds/20267/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "crunch"
+   ]
+  },
+  {
+   "title": "Apple_Crunch_07.wav",
+   "author": "Koops",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/Koops/sounds/20270/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "crunch"
+   ]
+  },
+  {
+   "title": "Apple_Crunch_12.wav",
+   "author": "Koops",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/Koops/sounds/20275/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "crunch"
+   ]
+  },
+  {
+   "title": "Plaintive cuckoo Cacamantis merulinus.mp3",
+   "author": "lomboy",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/lomboy/sounds/152325/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "cuckoo"
+   ]
+  },
+  {
+   "title": "Kendang, Kendhang or Gendang",
+   "author": "redafs",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/redafs/sounds/348234/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "drum",
+    "stone",
+    "clatter",
+    "creak",
+    "shutter"
+   ]
+  },
+  {
+   "title": "Body fall_04.wav",
+   "author": "Adam_N",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/Adam_N/sounds/346692/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "fall"
+   ]
+  },
+  {
+   "title": "Body fall_03.wav",
+   "author": "Adam_N",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/Adam_N/sounds/346693/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "fall"
+   ]
+  },
+  {
+   "title": "Body fall_02.wav",
+   "author": "Adam_N",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/Adam_N/sounds/346694/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "fall"
+   ]
+  },
+  {
+   "title": "Body fall_01.wav",
+   "author": "Adam_N",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/Adam_N/sounds/346695/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "fall"
+   ]
+  },
+  {
+   "title": "Bali xylophone",
+   "author": "thedialogueproject",
+   "licence": "CC0 1.0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://commons.wikimedia.org/wiki/File:Bali_xylophone.ogg",
+   "usedFor": [
+    "gamelan"
+   ]
+  },
+  {
+   "title": "Gasp.aif",
+   "author": "lsprice",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/lsprice/sounds/27897/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "gaspF"
+   ]
+  },
+  {
+   "title": "Surprised Woman ogg",
+   "author": "silversatyr",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/silversatyr/sounds/333267/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "gaspF"
+   ]
+  },
+  {
+   "title": "surprised gasps.wav",
+   "author": "Reitanna",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/Reitanna/sounds/232472/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "gaspF"
+   ]
+  },
+  {
+   "title": "Girl_Gasp_Heavy_Breathing.wav",
+   "author": "tcrocker68",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/tcrocker68/sounds/235586/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "gaspF",
+    "pant"
+   ]
+  },
+  {
+   "title": "GuyShock07.wav",
+   "author": "Otakua",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/Otakua/sounds/219895/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "gaspM"
+   ]
+  },
+  {
+   "title": "GuyShock06.wav",
+   "author": "Otakua",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/Otakua/sounds/219896/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "gaspM"
+   ]
+  },
+  {
+   "title": "GuyShock01.wav",
+   "author": "Otakua",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/Otakua/sounds/219899/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "gaspM"
+   ]
+  },
+  {
+   "title": "GuyShock05.wav",
+   "author": "Otakua",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/Otakua/sounds/219903/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "gaspM"
+   ]
+  },
+  {
+   "title": "Male grunts and groans",
+   "author": "pfranzen",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/pfranzen/sounds/404327/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "gaspM",
+    "gripeM",
+    "owM"
+   ]
+  },
+  {
+   "title": "Gong.wav",
+   "author": "timdrussell",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/timdrussell/sounds/51837/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "gong"
+   ]
+  },
+  {
+   "title": "POW01-E01-Voice.mp3",
+   "author": "Freed",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/Freed/sounds/19695/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "gripeF"
+   ]
+  },
+  {
+   "title": "Grunts.wav",
+   "author": "bennychico11",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/bennychico11/sounds/80438/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "gripeM",
+    "scold"
+   ]
+  },
+  {
+   "title": "male grunt.wav",
+   "author": "lipalearning",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/lipalearning/sounds/427972/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "gripeM",
+    "scold"
+   ]
+  },
+  {
+   "title": "wind_howling_01.wav",
+   "author": "Fasolt",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/Fasolt/sounds/113173/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "gust"
+   ]
+  },
+  {
+   "title": "batlle shouts: Come over, this way, hey, over here",
+   "author": "11linda",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/11linda/sounds/362665/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "heyF",
+    "murmurF"
+   ]
+  },
+  {
+   "title": "Disgusted/angry \"Ugh No\" female",
+   "author": "BlueSiren",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/BlueSiren/sounds/377738/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "heyF",
+    "gripeF"
+   ]
+  },
+  {
+   "title": "hey_give_it_back.wav",
+   "author": "dauser",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/dauser/sounds/328842/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "heyM",
+    "backM",
+    "murmurM"
+   ]
+  },
+  {
+   "title": "buttface.wav",
+   "author": "anguruso",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/anguruso/sounds/187762/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "heyM"
+   ]
+  },
+  {
+   "title": "Ey - shouting",
+   "author": "vikuserro",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/vikuserro/sounds/246304/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "heyM"
+   ]
+  },
+  {
+   "title": "Annoyed Mhm",
+   "author": "qubodup",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/qubodup/sounds/169742/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "hum"
+   ]
+  },
+  {
+   "title": "Bwana Kumala Gangsa Kantilan 09.flac",
+   "author": "cpolcyn",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/cpolcyn/sounds/249346/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "key",
+    "jegog"
+   ]
+  },
+  {
+   "title": "MALE LAUGH.wav",
+   "author": "Ch0cchi",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/Ch0cchi/sounds/15291/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "laugh"
+   ]
+  },
+  {
+   "title": "20080322.gust.3.wav",
+   "author": "dobroide",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/dobroide/sounds/51034/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "palms",
+    "flap"
+   ]
+  },
+  {
+   "title": "20080322.gust.1.wav",
+   "author": "dobroide",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/dobroide/sounds/51032/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "palms",
+    "flap"
+   ]
+  },
+  {
+   "title": "20080322.gust.2.wav",
+   "author": "dobroide",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/dobroide/sounds/51033/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "palms",
+    "flap"
+   ]
+  },
+  {
+   "title": "lino_00c_dirtybarefeet_run.wav",
+   "author": "sturmankin",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/sturmankin/sounds/272541/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "paw"
+   ]
+  },
+  {
+   "title": "161229-Four-Rooster-Calls-Bali.mp3",
+   "author": "Oxlaey",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/Oxlaey/sounds/371881/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "rooster"
+   ]
+  },
+  {
+   "title": "Running",
+   "author": "WarcakeStudios",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/WarcakeStudios/sounds/173596/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "shoe",
+    "kulkulH",
+    "kulkulL",
+    "stone",
+    "clatter",
+    "creak"
+   ]
+  },
+  {
+   "title": "Blocking Arm With Hand",
+   "author": "mmasonghi",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/mmasonghi/sounds/321810/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "smack"
+   ]
+  },
+  {
+   "title": "Clap4.wav",
+   "author": "HerbertBoland",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/HerbertBoland/sounds/28228/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "smack",
+    "snap"
+   ]
+  },
+  {
+   "title": "Clap1.aif",
+   "author": "ramjac",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/ramjac/sounds/21179/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "smack",
+    "snap"
+   ]
+  },
+  {
+   "title": "bali_starling02.wav",
+   "author": "soundbytez",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/soundbytez/sounds/111009/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "starling"
+   ]
+  },
+  {
+   "title": "bali_starling03.wav",
+   "author": "soundbytez",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/soundbytez/sounds/111010/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "starling"
+   ]
+  },
+  {
+   "title": "01-12 Footsteps, Tile, Male Barefoot, Fast Pace.wav",
+   "author": "SpliceSound",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/SpliceSound/sounds/197401/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "step",
+    "kulkulH",
+    "kulkulL",
+    "stone",
+    "clatter",
+    "creak"
+   ]
+  },
+  {
+   "title": "paving_01c_barefeet_run.wav",
+   "author": "sturmankin",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/sturmankin/sounds/273102/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "step"
+   ]
+  },
+  {
+   "title": "Wind-sea 03-091007.wav",
+   "author": "ra_gun",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/ra_gun/sounds/82270/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "surf"
+   ]
+  },
+  {
+   "title": "Heavy Impacts",
+   "author": "RICHERlandTV",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/RICHERlandTV/sounds/232358/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "thud"
+   ]
+  },
+  {
+   "title": "Ambience EXT day beach medium waves splash (estoril portugal).flac",
+   "author": "corkob",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/corkob/sounds/392647/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "wash",
+    "wave"
+   ]
+  },
+  {
+   "title": "20090827.single.wave.wav",
+   "author": "dobroide",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/dobroide/sounds/78922/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "wave"
+   ]
+  },
+  {
+   "title": "sea 01.wav",
+   "author": "hmilleo",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/hmilleo/sounds/425074/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "wave"
+   ]
+  },
+  {
+   "title": "Crashing Waves into Rocks 1",
+   "author": "amholma",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/amholma/sounds/376799/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "wave"
+   ]
+  },
+  {
+   "title": "swosh-07.flac",
+   "author": "qubodup",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/qubodup/sounds/59994/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "whoosh",
+    "zip"
+   ]
+  },
+  {
+   "title": "Clean Whoosh Sound",
+   "author": "qubodup",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/qubodup/sounds/60013/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "whoosh",
+    "zip"
+   ]
+  },
+  {
+   "title": "Air Cutting 14",
+   "author": "qubodup",
+   "licence": "CC0 1.0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "url": "https://freesound.org/people/qubodup/sounds/60001/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "whoosh",
+    "zip"
+   ]
+  },
+  {
+   "title": "Ropeswoosh 1.wav",
+   "author": "Benboncan",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by/3.0/",
+   "url": "https://freesound.org/people/Benboncan/sounds/77936/",
+   "via": "FSD50K, https://zenodo.org/records/4060432",
+   "usedFor": [
+    "whoosh"
+   ]
+  }
+ ]
+}
