@@ -164,7 +164,8 @@
    "usedFor": [
     "cloth",
     "flap",
-    "strap"
+    "strap",
+    "fur"
    ]
   },
   {
@@ -623,7 +624,10 @@
    "url": "https://freesound.org/people/sturmankin/sounds/272541/",
    "via": "FSD50K, https://zenodo.org/records/4060432",
    "usedFor": [
-    "paw"
+    "paw",
+    "pad",
+    "palm",
+    "grit"
    ]
   },
   {
@@ -723,7 +727,10 @@
     "kulkulL",
     "stone",
     "clatter",
-    "creak"
+    "creak",
+    "pad",
+    "palm",
+    "grit"
    ]
   },
   {
@@ -734,7 +741,10 @@
    "url": "https://freesound.org/people/sturmankin/sounds/273102/",
    "via": "FSD50K, https://zenodo.org/records/4060432",
    "usedFor": [
-    "step"
+    "step",
+    "pad",
+    "palm",
+    "grit"
    ]
   },
   {
